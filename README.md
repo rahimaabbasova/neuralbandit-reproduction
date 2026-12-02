@@ -1,6 +1,7 @@
 # NeuralBandit reproduction and NeuralBandit++
 
-Deep Learning for Data Science Final Project (Columbia University), Track 8: LLM agents + bandits. Author: Rahima Abbasova.
+Deep Learning for Data Science Final Project (Columbia University), Track 8: LLM agents + bandits.
+Author: Rahima Abbasova.
 
 **Part 1** reproduces *A Neural Networks Committee for the Contextual Bandit Problem* (Allesiardo, Féraud & Bouneffouf, ICONIP 2014) on the Forest Cover Type data set.
 **Part 2** finds the weak points of that method and proposes **NeuralBandit++**: a neural bandit that is much more accurate, recovers from label drift in a few thousand steps, and can call tools, including a real LLM, while staying robust when a tool changes what its outputs mean. It is also applied to EV battery-pack fault diagnosis.
